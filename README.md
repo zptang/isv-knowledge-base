@@ -1,12 +1,12 @@
-## ISV生态知识库技能（isv-knowledge-base）
+## ISV生态伙伴助手（isv-knowledge-base）
 
-金蝶AI星空 ISV生态知识库的 QoderWork 技能，基于[金蝶云社区 ISV研发规范专题](https://vip.kingdee.com/link/s/l5wKZ)整理，覆盖ISV产品从加盟入驻到产品上市的全生命周期知识。
+金蝶AI星空 ISV生态伙伴助手的 QoderWork 技能，基于[金蝶云社区 ISV研发规范专题](https://vip.kingdee.com/link/s/l5wKZ)整理，覆盖ISV产品从加盟入驻到产品上市的全生命周期知识。
 
 ### 技能概览
 
 | 项目 | 说明 |
 |------|------|
-| 技能名称 | `isv-knowledge-base` |
+| 技能名称 | ISV生态伙伴助手 (`isv-knowledge-base`) |
 | 知识来源 | 金蝶云社区 ISV研发规范专题 |
 | 文章总数 | 74 篇 |
 | 分类数量 | 6 大分类 |
